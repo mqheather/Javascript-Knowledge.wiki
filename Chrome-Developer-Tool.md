@@ -1,0 +1,1 @@
+1. [Understand Network](https://developers.google.com/web/tools/chrome-devtools/network-performance/understanding-resource-timing)
