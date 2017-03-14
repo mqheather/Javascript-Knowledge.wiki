@@ -9,3 +9,4 @@
 8. [ES6 ECMAScript 6 — New Features: Overview & Comparison](http://es6-features.org/#Constants)
 9. [Think You Know ES6? Prove it!](http://tutorialzine.com/2015/11/think-you-know-es6-prove-it/)
 10. [Javascript quiz. ES6 edition.](http://perfectionkills.com/javascript-quiz-es6/)
+11. [ES5, ES6, ES2016, ES.Next: JavaScript 的版本是怎么回事？](https://huangxuan.me/2015/09/22/js-version/)
