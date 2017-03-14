@@ -22,3 +22,4 @@
 14. [ES6 quiz](https://wall.itsquiz.com/activations/56dd593abc8a15ef3f8bfa01/es6-quiz)
 15. [ECMAScript 6 入门](http://es6.ruanyifeng.com/)
 16. [ECMAScript® 2015 Language Specification](http://www.ecma-international.org/ecma-262/6.0/#sec-ecmascript-language-expressions)
+17. [箭头函数](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Functions/Arrow_functions)
