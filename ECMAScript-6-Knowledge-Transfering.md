@@ -3,7 +3,8 @@
 ## [New Features of ECMAScript 6](http://es6-features.org/)
 
 # Test Yourself
-##
+##[Quiz](http://perfectionkills.com/javascript-quiz-es6/)
+##[Quiz Explanation](https://gist.github.com/DmitrySoshnikov/3928607cb8fdba42e712)
 # Reference
 1. [5 Great Features In EcmaScript 6](http://www.wintellect.com/devcenter/nstieglitz/5-great-features-in-es6-harmony)
 2. [ECMAScript 6 equivalents in ES5](https://github.com/addyosmani/es6-equivalents-in-es5)
