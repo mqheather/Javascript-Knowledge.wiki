@@ -20,3 +20,4 @@
 12. [ES5, ES6, ES2016, ES.Next: JavaScript 的版本是怎么回事？](https://huangxuan.me/2015/09/22/js-version/)
 13. [Quiz: JavaScript ES6, Do You Know the Right Tool for the Job?](https://code.tutsplus.com/articles/quiz-javascript-es6-do-you-know-the-right-tool-for-the-job--cms-26051)
 14. [ES6 quiz](https://wall.itsquiz.com/activations/56dd593abc8a15ef3f8bfa01/es6-quiz)
+15. [ECMAScript 6 入门](http://es6.ruanyifeng.com/)
